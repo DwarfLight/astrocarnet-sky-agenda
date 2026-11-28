@@ -1,45 +1,8 @@
 {
-  "updatedAt": "2026-11-27T14:51:22+01:00",
+  "updatedAt": "2026-11-28T13:59:04+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
-    {
-      "date": "2026-11-27",
-      "label": "Vendredi 27 novembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Lune gibbeuse décroissante",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "00:05"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:15"
-        },
-        {
-          "type": "planet",
-          "title": "Mercure",
-          "visible_from": "07:05"
-        }
-      ]
-    },
     {
       "date": "2026-11-28",
       "label": "Samedi 28 novembre",
@@ -259,6 +222,43 @@
           "type": "planet",
           "title": "Mercure",
           "visible_from": "07:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Vendredi 4 décembre",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Dernier croissant",
+          "visible_from": "03:40"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:05"
+        },
+        {
+          "type": "planet",
+          "title": "Mercure",
+          "visible_from": "07:35"
         }
       ]
     }
