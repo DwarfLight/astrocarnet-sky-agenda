@@ -1,45 +1,8 @@
 {
-  "updatedAt": "2026-12-03T04:48:32+01:00",
+  "updatedAt": "2026-12-04T06:13:13+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
-    {
-      "date": "2026-12-03",
-      "label": "Jeudi 3 décembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Dernier croissant",
-          "visible_from": "02:30"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:05"
-        },
-        {
-          "type": "planet",
-          "title": "Mercure",
-          "visible_from": "07:30"
-        }
-      ]
-    },
     {
       "date": "2026-12-04",
       "label": "Vendredi 4 décembre",
@@ -229,6 +192,38 @@
           "type": "moon",
           "title": "Nouvelle Lune",
           "visible_from": "09:25"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Jeudi 10 décembre",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Nouvelle Lune",
+          "visible_from": "10:10"
         },
         {
           "type": "planet",
