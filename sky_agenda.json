@@ -1,45 +1,8 @@
 {
-  "updatedAt": "2026-12-04T06:13:13+01:00",
+  "updatedAt": "2026-12-05T14:20:03+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
-    {
-      "date": "2026-12-04",
-      "label": "Vendredi 4 décembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Dernier croissant",
-          "visible_from": "03:40"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:05"
-        },
-        {
-          "type": "planet",
-          "title": "Mercure",
-          "visible_from": "07:35"
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "label": "Samedi 5 décembre",
@@ -224,6 +187,38 @@
           "type": "moon",
           "title": "Nouvelle Lune",
           "visible_from": "10:10"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Vendredi 11 décembre",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Croissant lunaire",
+          "visible_from": "10:50"
         },
         {
           "type": "planet",
