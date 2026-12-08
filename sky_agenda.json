@@ -1,50 +1,8 @@
 {
-  "updatedAt": "2026-12-07T16:20:29+01:00",
+  "updatedAt": "2026-12-08T16:29:37+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
-    {
-      "date": "2026-12-07",
-      "label": "Lundi 7 décembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Nouvelle Lune",
-          "visible_from": "07:15"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:00"
-        },
-        {
-          "type": "planet",
-          "title": "Mercure",
-          "visible_from": "07:50"
-        },
-        {
-          "type": "meteor",
-          "title": "Géminides",
-          "note": "Pic dans 7 jours."
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "label": "Mardi 8 décembre",
@@ -74,6 +32,11 @@
           "type": "planet",
           "title": "Vénus",
           "visible_from": "05:00"
+        },
+        {
+          "type": "meteor",
+          "title": "Géminides",
+          "note": "Pic dans 6 jours."
         }
       ]
     },
@@ -234,6 +197,43 @@
           "type": "planet",
           "title": "Vénus",
           "visible_from": "05:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Lundi 14 décembre",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Croissant lunaire",
+          "visible_from": "12:00"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:00"
+        },
+        {
+          "type": "meteor",
+          "title": "Géminides",
+          "note": "Pic cette nuit."
         }
       ]
     }
