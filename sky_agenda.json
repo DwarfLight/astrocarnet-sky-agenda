@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T11:02:06+01:00",
+  "updatedAt": "2026-12-20T11:08:08+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
     {
-      "date": "2026-12-19",
-      "label": "Samedi 19 décembre",
+      "date": "2026-12-20",
+      "label": "Dimanche 20 décembre",
       "source": "AstroCarnet Auto · Skyfield",
       "items": [
         {
@@ -36,39 +36,7 @@
         {
           "type": "meteor",
           "title": "Ursides",
-          "note": "Pic dans 3 jours."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "label": "Dimanche 20 décembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Lune gibbeuse croissante",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:05"
+          "note": "Pic dans 2 jours."
         }
       ]
     },
@@ -213,6 +181,38 @@
         {
           "type": "moon",
           "title": "Pleine Lune",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:10"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Samedi 26 décembre",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Lune gibbeuse décroissante",
           "visible_from": "début de nuit"
         },
         {
