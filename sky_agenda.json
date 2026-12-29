@@ -1,45 +1,8 @@
 {
-  "updatedAt": "2026-12-28T14:05:59+01:00",
+  "updatedAt": "2026-12-29T13:32:07+01:00",
   "location": "Saint-Germain / Troyes",
   "source": "AstroCarnet Auto · Skyfield",
   "days": [
-    {
-      "date": "2026-12-28",
-      "label": "Lundi 28 décembre",
-      "source": "AstroCarnet Auto · Skyfield",
-      "items": [
-        {
-          "type": "moon",
-          "title": "Lune gibbeuse décroissante",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Mars",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Jupiter",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Saturne",
-          "visible_from": "début de nuit"
-        },
-        {
-          "type": "planet",
-          "title": "Vénus",
-          "visible_from": "05:15"
-        },
-        {
-          "type": "meteor",
-          "title": "Quadrantides",
-          "note": "Pic dans 6 jours."
-        }
-      ]
-    },
     {
       "date": "2026-12-29",
       "label": "Mardi 29 décembre",
@@ -69,6 +32,11 @@
           "type": "planet",
           "title": "Vénus",
           "visible_from": "05:15"
+        },
+        {
+          "type": "meteor",
+          "title": "Quadrantides",
+          "note": "Pic dans 5 jours."
         }
       ]
     },
@@ -234,6 +202,38 @@
           "type": "meteor",
           "title": "Quadrantides",
           "note": "Pic cette nuit."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "label": "Lundi 4 janvier",
+      "source": "AstroCarnet Auto · Skyfield",
+      "items": [
+        {
+          "type": "moon",
+          "title": "Dernier croissant",
+          "visible_from": "06:15"
+        },
+        {
+          "type": "planet",
+          "title": "Mars",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Jupiter",
+          "visible_from": "début de nuit"
+        },
+        {
+          "type": "planet",
+          "title": "Vénus",
+          "visible_from": "05:25"
+        },
+        {
+          "type": "planet",
+          "title": "Saturne",
+          "visible_from": "17:30"
         }
       ]
     }
